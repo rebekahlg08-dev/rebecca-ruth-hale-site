@@ -1,0 +1,13 @@
+{
+  "name": "rebecca-ruth-hale-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs --production",
+    "preview:build": "node scripts/build.mjs --preview",
+    "test": "node scripts/test.mjs",
+    "check:content-diff": "node scripts/check-content-diff.mjs"
+  }
+}

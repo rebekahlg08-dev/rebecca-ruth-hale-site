@@ -1,0 +1,16 @@
+{
+  "slug":"relocation",
+  "nav":"Relocating",
+  "title":"Moving to San Antonio | Home & Housing Planning with Rebecca Hale",
+  "description":"Plan a move to San Antonio, compare locations and housing options, and work through timing with Rebecca Hale at JBGoodwin.",
+  "headline":"A new place. A new chapter.",
+  "eyebrow":"RELOCATING TO SAN ANTONIO",
+  "answer":"Start a San Antonio relocation by identifying your move date, budget, required destinations, housing preferences and whether renting or buying fits your timeline. Rebecca Hale can help you organize a home search and discuss available service options before you commit to a move.",
+  "intro":"Starting over somewhere new can feel overwhelming. You don't have to know every neighborhood or have every decision made before reaching out. Let's start with what your everyday life needs to look like.",
+  "intent":"relocation",
+  "cta":"Plan my San Antonio move",
+  "sections":[{"heading":"Make a timeline", "paragraphs":["Identify the date you need to be settled, any current lease or sale obligations, work and travel arrangements, and time for visits or remote research. Leave room for financing, contract and moving contingencies."]},{"heading":"Create a location shortlist", "paragraphs":["Use your own destinations, budget and housing needs to narrow the search. Compare actual routes, property features, taxes, insurance and any applicable fees. Verify details with the relevant providers and authorities."]},{"heading":"Decide whether to rent, buy or build", "paragraphs":["Your best next step depends on your circumstances, not a blanket rule. Compare near-term cash requirements, lease or closing deadlines, flexibility and the costs of ownership. Discuss brokerage service availability and compensation before starting property-specific work."]}],
+  "faq":[{"q":"Can I start the search before I arrive in San Antonio?","a":"Yes. Start with an introductory planning conversation and your own criteria. Property availability and any remote viewing arrangements need to be confirmed."},{"q":"Should I rent before buying after a relocation?","a":"It depends on your timeline, finances and how much certainty you have about your location. Compare flexibility and total costs before deciding."}],
+  "related":["north-central-san-antonio","rent-or-buy","new-construction"],
+  "sources":[]
+}

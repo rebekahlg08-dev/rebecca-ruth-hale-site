@@ -1,0 +1,21 @@
+{
+  "slug":"north-central-san-antonio",
+  "nav":"Explore the area",
+  "title":"North Central San Antonio Real Estate | Stone Oak, Bulverde & More",
+  "description":"Explore housing choices around North Central San Antonio, Stone Oak, Rogers Ranch, Bitters Road and Bulverde with Rebecca Hale.",
+  "headline":"Find a location that fits the way you live.",
+  "eyebrow":"NORTH CENTRAL SAN ANTONIO & SURROUNDING COMMUNITIES",
+  "answer":"Rebecca Hale serves greater San Antonio, with a geographic focus on North Central San Antonio, Stone Oak, Rogers Ranch, the Bitters Road area and Bulverde. Compare the actual property, commute, local services, recurring costs and your personal priorities before choosing an area.",
+  "intro":"Where you live affects your everyday routine. I can help you turn your own location priorities into a practical search, whether you're looking at existing homes or exploring new construction.",
+  "intent":"area-search",
+  "cta":"Explore my location options",
+  "sections":[
+    {"heading":"Stone Oak and Rogers Ranch", "paragraphs":["If you're considering these North San Antonio areas, start with the addresses that matter to your daily routine. Compare available property types, exact commute routes, price, association documents and property-specific costs. Verify any amenity access for the specific home."]},
+    {"heading":"Bitters Road and North Central San Antonio", "paragraphs":["Search by the destinations you need to reach rather than assuming a neighborhood label tells you everything. Compare home condition, lot size, maintenance responsibilities and access to your chosen amenities."]},
+    {"heading":"Bulverde and nearby Comal County communities", "paragraphs":["For homes outside the central city, compare commute, utility arrangements, taxes and district charges, internet availability and maintenance needs at the property level. Ask about both available resale and new-build choices."]},
+    {"heading":"Do your own independent location research", "paragraphs":["For school assignments, contact the district and confirm the exact address. For travel times, use current route information and test the journey if possible. Rebecca does not steer clients based on protected characteristics or rank communities by who lives there."]}
+  ],
+  "faq":[{"q":"Does Rebecca only work in North Central San Antonio?","a":"No. North Central San Antonio and surrounding communities are a focus, not a service boundary. Ask about your specific location."},{"q":"How should I compare neighborhoods when moving to San Antonio?","a":"Choose objective criteria based on your own needs, including budget, commute, property features, local services and verified recurring costs. Research school boundaries and other location facts directly with the relevant authorities."}],
+  "related":["relocation","new-construction","first-time-homebuyers"],
+  "sources":[]
+}

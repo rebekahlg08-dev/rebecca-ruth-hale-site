@@ -1,0 +1,21 @@
+{
+  "name": "Rebecca Hale",
+  "professionalTitle": "Real Estate Sales Agent",
+  "brokerage": "JBGoodwin",
+  "market": "Greater San Antonio, Texas",
+  "primaryGeography": "North Central San Antonio",
+  "additionalGeographicFocus": ["Stone Oak", "Rogers Ranch", "Bitters Road area", "Bulverde"],
+  "specialties": ["First-time homebuyers", "New construction"],
+  "newHomeSalesExperienceYears": 5,
+  "previousBuilders": ["View Homes", "Centex"],
+  "tagline": "A home for the life you're building.",
+  "bioSource": "content/bio.md",
+  "bioStatus": "approved-locked",
+  "bioApprovalDate": "2026-12-02",
+  "publicationChecks": {
+    "confirmBrokerageDisplayNameAndAdvertisingRequirements": true,
+    "confirmRealtorMembershipBeforeUsingDesignation": true,
+    "confirmRebeccaConsentForPersonalBioPublication": true,
+    "confirmContactInformationAndPublicWebsiteDomain": true
+  }
+}

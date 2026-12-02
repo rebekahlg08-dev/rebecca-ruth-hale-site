@@ -1,0 +1,20 @@
+{
+  "slug":"builder-comparison",
+  "nav":"Builder comparison",
+  "title":"Compare San Antonio Home Builders | Rebecca Hale",
+  "description":"Use a practical checklist to compare new-home builders in San Antonio, including questions informed by Rebecca Hale's View Homes and Centex experience.",
+  "headline":"Compare the home. Compare the terms. Compare the fit.",
+  "eyebrow":"A BUYER'S BUILDER COMPARISON GUIDE",
+  "answer":"Compare builders using the specific home and written terms: total purchase price, included features, available lots, financing requirements, estimated recurring costs, delivery timing, inspection rights and warranty coverage. Rebecca Hale's five years in new-home sales with View Homes and Centex provide context, not a current endorsement of either builder.",
+  "intro":"Two homes that look similarly priced can represent very different decisions. A good comparison starts with the details that matter to you, not a ranking that assumes everyone has the same needs.",
+  "intent":"new-construction",
+  "cta":"Build my comparison shortlist",
+  "sections":[
+    {"heading":"View Homes and Centex: experience, not endorsement", "paragraphs":["Rebecca previously worked in new-home sales with View Homes and Centex. Her role today is as a real estate sales agent at JBGoodwin. Verify the current builder, community, home and incentive details directly before making any decision; this site is not an official builder website."]},
+    {"heading":"Your comparison checklist", "paragraphs":["Ask each builder for the exact address or homesite, the total price and included features, elevation and lot details, taxes and recurring fees, the proposed financing and incentives, estimated completion date, inspection arrangements and warranty documents. Record the date each detail was confirmed."]},
+    {"heading":"Before you commit", "paragraphs":["Compare written offers on the same basis and ask qualified professionals about financing, condition and legal questions. Do not treat a base price, promotional rate or incentive as a guaranteed final cost."]}
+  ],
+  "faq":[{"q":"Which San Antonio builder is best?","a":"There is no universal answer. Compare a current home, location, contract, price, included features and service based on your own priorities."},{"q":"Does Rebecca only work with View Homes and Centex?","a":"No. Those are her former employers, not a limitation on which suitable homes or builders a buyer may consider."}],
+  "related":["new-construction","first-time-homebuyers"],
+  "sources":[]
+}

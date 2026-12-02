@@ -1,0 +1,29 @@
+{
+  "origin": "https://rebeccaruthhale.com",
+  "displayName": "Rebecca Hale",
+  "brokerageName": "JBGoodwin",
+  "title": "Real Estate Sales Agent",
+  "tagline": "A home for the life you're building.",
+  "headshot": {"path": "/assets/rebecca-hale-headshot.svg", "alt": "", "isPlaceholder": true},
+  "contact": {"email": null, "phone": null, "brokerageProfileUrl": null},
+  "disclosures": {
+    "iabs": "https://drive.google.com/file/d/15cG-FdzCCvh2pYrHW25UMXwXRgQSC0pe/view?usp=drive_link",
+    "consumerProtection": "https://www.trec.texas.gov/sites/default/files/pdf-forms/CN%201-5_0.pdf"
+  },
+  "lead": {"endpoint": null, "processorName": null, "rentalIntakeEnabled": false},
+  "release": {
+    "brokerApprovedAdvertising": false,
+    "brokerNameAndLicenseVerified": false,
+    "publicBioConsent": false,
+    "iabsCurrentCompleteAndPublic": false,
+    "consumerNoticeVerified": false,
+    "contactAndLeadDeliveryVerified": false,
+    "privacyAndRetentionApproved": false,
+    "headshotRightsApproved": false,
+    "domainAndHttpsVerified": false,
+    "rentalServicesApproved": false,
+    "approvedBy": null,
+    "reviewDate": null,
+    "approvalReference": null
+  }
+}

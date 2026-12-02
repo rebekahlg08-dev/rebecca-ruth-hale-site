@@ -1,0 +1,19 @@
+{
+  "slug": "example-guide",
+  "nav": "Example guide",
+  "title": "Example guide | Rebecca Hale",
+  "description": "Replace with a specific, accurate summary of the article.",
+  "headline": "Replace with the article headline",
+  "eyebrow": "SAN ANTONIO REAL ESTATE GUIDE",
+  "answer": "Answer the question clearly and accurately in two or three sentences.",
+  "intro": "Explain why the question matters to a prospective client.",
+  "intent": "first-home",
+  "cta": "Talk through my options",
+  "sections": [{"heading":"A useful subheading", "paragraphs":["Write substantive, verified guidance in plain language."]}],
+  "faq": [{"q":"A real consumer question?", "a":"A direct, sourced answer."}],
+  "related": ["first-time-homebuyers"],
+  "sources": [],
+  "status": "draft",
+  "reviewedBy": null,
+  "reviewDate": null
+}

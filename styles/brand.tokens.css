@@ -1,0 +1,26 @@
+/* Approved palette 2026-12-02. */
+:root {
+  --brand-purple: #4A276A;
+  --brand-black: #171419;
+  --brand-gold: #C6A15B;
+  --brand-ivory: #FBF6ED;
+  --brand-gold-ink: #79571F;
+
+  --color-background: var(--brand-ivory);
+  --color-text: var(--brand-black);
+  --color-heading: var(--brand-purple);
+  --color-primary: var(--brand-purple);
+  --color-on-primary: var(--brand-ivory);
+  --color-dark-surface: var(--brand-black);
+  --color-on-dark: var(--brand-ivory);
+  --color-accent: var(--brand-gold);
+  --color-accent-text-on-light: var(--brand-gold-ink);
+  --color-focus: var(--brand-purple);
+  --color-focus-on-dark: var(--brand-gold);
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+/* Gold is decorative on ivory. Use dark gold ink for small text on ivory.
+   Use ivory text on purple buttons and ivory/gold text on black surfaces.
+   Use black text on gold buttons. Do not place black text on purple. */

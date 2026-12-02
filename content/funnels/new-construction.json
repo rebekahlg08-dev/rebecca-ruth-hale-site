@@ -1,0 +1,25 @@
+{
+  "slug":"new-construction",
+  "nav":"New construction",
+  "title":"San Antonio New Construction Buyer Agent | Rebecca Hale",
+  "description":"Compare San Antonio new homes, builder incentives, contract questions and timelines with Rebecca Hale's five years of prior builder-side sales experience.",
+  "headline":"Before you visit a model home, know what to ask.",
+  "eyebrow":"SAN ANTONIO NEW CONSTRUCTION",
+  "answer":"Rebecca Hale previously worked in new-home sales for View Homes and Centex for five years. As a Texas real estate sales agent with JBGoodwin, she can help buyers compare builders, communities, included features, incentives and timelines under an appropriate representation agreement. She is not affiliated with or endorsed by those builders in her current role.",
+  "intro":"I spent five years working on the builder side of new-home sales. I understand how exciting it is to walk through a model home, and how many decisions can be hidden behind the excitement. My goal is to help you approach that process with a clear picture of what you're choosing.",
+  "intent":"new-construction",
+  "cta":"Compare my new-home options",
+  "sections":[
+    {"heading":"Ask about representation before the first builder visit", "paragraphs":["A builder's sales consultant generally works for the builder. An agent representing you has a different role. Builder registration requirements vary, so ask Rebecca to confirm the applicable policy before visiting a model home or contacting a community. Discuss representation and negotiable broker compensation first."]},
+    {"heading":"Compare the real cost, not only the advertised price", "paragraphs":["Ask which features are included, whether the lot or design choices cost extra, what incentives require, how closing costs are handled, and how property taxes, insurance, association charges and district assessments affect your budget. Request current written details and have a lender compare financing scenarios."]},
+    {"heading":"Understand the contract, inspection and timeline", "paragraphs":["A completed inventory home and a home that has yet to be built may have different timelines and terms. Ask about deposits, construction milestones, independent inspections, warranties, closing dates and what happens if plans change. Consult qualified legal, inspection and lending professionals for advice in their respective fields."]},
+    {"heading":"Make a fair comparison between builders", "paragraphs":["Rebecca's prior work with View Homes and Centex informs the questions she asks. It does not create a current partnership or preferential pricing. Compare all suitable builders and existing homes based on your priorities, not on a sales promotion alone."]}
+  ],
+  "faq":[
+    {"q":"Can I bring my own real estate agent to a San Antonio builder?","a":"Often you can, but agent registration and compensation arrangements vary by builder. Confirm the requirements before your first visit and complete the appropriate written buyer agreement before a showing."},
+    {"q":"Are builder incentives always the best deal?","a":"No. Check the written incentive terms, qualifying lender or closing requirements, purchase price, total financing cost and cash to close. Availability and terms can change."},
+    {"q":"Should I get an independent inspection on a new home?","a":"Consider discussing inspection rights and timing with your agent and a qualified independent inspector. New construction does not remove the need to evaluate the property's condition."}
+  ],
+  "related":["first-time-homebuyers","builder-comparison","north-central-san-antonio"],
+  "sources":[{"label":"TREC: written buyer agreements and non-representation","url":"https://www.trec.texas.gov/article/what-changes-2026-about-buyertenant-representation-texas"}]
+}

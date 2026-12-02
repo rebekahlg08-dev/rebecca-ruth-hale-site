@@ -1,0 +1,24 @@
+{
+  "slug": "first-time-homebuyers",
+  "nav": "First home",
+  "title": "First-Time Homebuyers in San Antonio | Rebecca Hale",
+  "description": "Learn how to prepare for your first home in San Antonio, compare new and existing homes, and plan your next step with Rebecca Hale.",
+  "headline": "Your first home starts with a conversation.",
+  "eyebrow": "FIRST-TIME HOMEBUYERS IN SAN ANTONIO",
+  "answer": "Start by understanding your comfortable monthly housing budget, cash needed at closing and timeline. A lender can explain available financing and preapproval; Rebecca Hale can help you compare homes, neighborhoods and the purchase process. You do not need to have every answer before making an initial inquiry.",
+  "intro": "If you've ever wondered whether homeownership is really within reach, you're not alone. You deserve to understand your options before you feel pressured to make a decision. Whether a first home is months away or you're ready to start touring, let's find your next useful step.",
+  "intent": "first-home",
+  "cta": "Plan my first home",
+  "sections": [
+    {"heading":"Start with what you can comfortably afford", "paragraphs":["Purchase price is only one piece of the picture. Ask a lender to estimate principal, interest, taxes, insurance, possible mortgage insurance, cash to close and any association or district charges. Build room in your budget for maintenance and reserves. A loan estimate and lender guidance are more useful than an online guess."]},
+    {"heading":"Compare new construction and resale side by side", "paragraphs":["A new home may offer builder incentives or warranties, while an existing home may offer a different location, established landscaping or more flexibility on timing. Compare the actual home, included features, total monthly cost, inspection options and your long-term priorities, not just a headline price."]},
+    {"heading":"Take the process one decision at a time", "paragraphs":["Start with an introductory conversation, speak with a lender when appropriate, clarify how representation and compensation work, then compare homes and plan tours. In Texas, a written agreement is generally required before a license holder shows residential property to a prospective buyer or presents an offer when no showing occurs. Rebecca will explain the appropriate brokerage paperwork before those services."]}
+  ],
+  "faq":[
+    {"q":"Do I need to be preapproved before talking with a real estate agent?","a":"No. An introductory conversation can help you identify questions to discuss with a lender and decide when to get preapproved. A preapproval is not a guarantee of a loan."},
+    {"q":"Can a first-time buyer purchase new construction?","a":"Yes, if the home, financing and contract work for the buyer. Compare the full cost, timing and terms with other options rather than assuming a new or resale home is automatically better."},
+    {"q":"How much does buyer representation cost?","a":"Broker compensation is negotiable and is not set by law. Discuss the scope, payment arrangements and written agreement before brokerage services begin."}
+  ],
+  "related":["new-construction","rent-or-buy","north-central-san-antonio"],
+  "sources":[{"label":"TREC: 2026 buyer and tenant representation changes","url":"https://www.trec.texas.gov/article/what-changes-2026-about-buyertenant-representation-texas"}]
+}

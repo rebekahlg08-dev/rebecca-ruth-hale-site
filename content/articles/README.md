@@ -1,0 +1,3 @@
+# Article workflow
+
+Put one JSON article per file here. Use the fields in `docs/article-template.json`. The renderer validates all fields and rejects unknown keys, raw markup, duplicate slugs, unsafe links and unknown related pages. `status: draft` articles are never rendered or added to a sitemap; `status: published` requires a named reviewer, ISO review date and source links. Only publish after Rebecca and the designated reviewer have approved factual claims, advertising, media and fair housing. Use individual articles to answer genuine questions, not repetitive pages for every keyword. Sources must be checked manually, not invented.
